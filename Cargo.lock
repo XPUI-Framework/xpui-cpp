@@ -10,7 +10,7 @@ source = "git+https://github.com/XPUI-Framework/xpui-framework?branch=main#13aec
 [[package]]
 name = "xpui-abi-check"
 version = "0.1.0"
-source = "git+https://github.com/XPUI-Framework/xpui-backends?branch=main#e15f974063028ea35b5fddfe7748337014b44315"
+source = "git+https://github.com/XPUI-Framework/xpui-backends?branch=main#f7f2fa3cac613498d9ef5ef6613c12ecafe46836"
 
 [[package]]
 name = "xpui-cpp-abi"
@@ -31,7 +31,7 @@ dependencies = [
 [[package]]
 name = "xpui-fui"
 version = "0.1.0"
-source = "git+https://github.com/XPUI-Framework/xpui-backends?branch=main#e15f974063028ea35b5fddfe7748337014b44315"
+source = "git+https://github.com/XPUI-Framework/xpui-backends?branch=main#f7f2fa3cac613498d9ef5ef6613c12ecafe46836"
 dependencies = [
  "xpui",
 ]
