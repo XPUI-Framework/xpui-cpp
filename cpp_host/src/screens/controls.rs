@@ -122,9 +122,9 @@ impl Screen for Controls {
             Hint::text("-"),
             Hint::text("+"),
         )
-        // An overlay rather than content: the scroll view must not clip it, and
+        // A cover rather than content: the scroll view must not clip it, and
         // it must not scroll away with the rows underneath.
-        .overlay_if(
+        .cover_if(
             self.picking,
             Modal::picker(tr(c"STR_CONTROLS_MODE"), self.modes())
                 .selected(self.mode)
